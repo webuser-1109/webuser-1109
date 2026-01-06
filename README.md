@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![Top Langs](https://github-readme-stats-sooty-five-44.vercel.app/api/top-langs/?username=webuser-1109&layout=compact&theme=dracula)
+
 <!--
 **webuser-1109/webuser-1109** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
